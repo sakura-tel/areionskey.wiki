@@ -12,7 +12,7 @@ git clone -b master git://github.com/sakura-tel/areionskey.git
 ### 1-2. `areionskey` ディレクトリに移動
 
 ``` shell
-cd misskey
+cd areionskey
 ```
 
 ### 1-3. [最新のリリース](https://github.com/sakura-tel/areionskey/releases/latest) を確認
