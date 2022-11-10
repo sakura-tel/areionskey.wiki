@@ -1,6 +1,6 @@
 # Areionskey
 ## 概要
-Areionskey（アレイオンスキー）は [めいv11](https://github.com/mei23/misskey-v11) ベースの 非中央集権型 マイクロブログ・プラットフォーム です。
+Areionskey（アレイオンスキー）は [めいv11](https://github.com/mei23/misskey-v11) ベースの 連合/分散型 マイクロブログ・プラットフォーム です。
 
 公式インスタンス [umaMilkey](https://uma.milkey.homes) : 競馬・ウマ娘の話題が中心のインスタンスです。
 
